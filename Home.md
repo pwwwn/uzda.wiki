@@ -1,5 +1,7 @@
 # Uzda
 
+[Русская версия Wiki →](Home-ru)
+
 Welcome to the Uzda wiki. Uzda is an agent runtime and harness router. It reads YAML harness manifests, calls OpenAI-compatible model APIs, executes declared command and native HTTP tools, and records execution traces.
 
 Uzda does not train models, alter model weights, or read weight files. It is pre-release; documented interfaces describe the current source tree and are not a compatibility promise.
