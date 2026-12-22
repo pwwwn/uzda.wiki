@@ -1,6 +1,6 @@
 # Uzda
 
-[Русская версия Wiki →](Home-ru)
+Full documentation: [pwwwn.github.io/uzda](https://pwwwn.github.io/uzda/) · [Russian version](https://pwwwn.github.io/uzda/ru/)
 
 Welcome to the Uzda wiki. Uzda is an agent runtime and harness router. It reads YAML harness manifests, calls OpenAI-compatible model APIs, executes declared command and native HTTP tools, and records execution traces.
 
